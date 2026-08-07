@@ -117,12 +117,6 @@ Além disso, comecei a desenvolver uma forma mais lógica de pensar antes de esc
 
 ---
 
- 📸 Preview
-
-> *Adicione aqui uma captura de tela do jogo.*
-
----
-
  🔮 Melhorias futuras
 
 - Adicionar sons mais suaves.
